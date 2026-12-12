@@ -1,0 +1,440 @@
+[
+ {
+  "key": "baqian_blitz",
+  "name": "钢铁闪击",
+  "style": "低费闪击 / 坦克空袭",
+  "desc": "以 1~3 费闪击坦克和轰炸机抢节奏，前两回合就把单位推上前线；空袭警报与钢铁洪流保证手牌与指挥点续航。",
+  "main": "baqian",
+  "deck": {
+   "hq": "hq_baqian",
+   "main": "baqian",
+   "cards": [
+    "baqian_w1_limited_06",
+    "wuhei_w1_limited_04",
+    "baqian_w1_standard_08",
+    "baqian_w1_standard_10",
+    "baqian_w2_limited_16",
+    "wuhei_w1_limited_06",
+    "baqian_w1_limited_04",
+    "wuhei_w1_standard_09",
+    "baqian_w1_limited_05",
+    "wuhei_w1_limited_05",
+    "wuhei_w1_special_02",
+    "baqian_w1_standard_07",
+    "baqian_w1_standard_09",
+    "baqian_w2_special_13",
+    "wuhei_w1_standard_07",
+    "baqian_w2_standard_18",
+    "wuhei_w2_limited_16",
+    "wuhei_w2_standard_18",
+    "wuhei_w1_standard_08",
+    "baqian_w1_special_02",
+    "wuhei_w1_special_03",
+    "baqian_w1_special_03",
+    "baqian_w1_elite_01",
+    "baqian_w2_standard_17",
+    "baqian_w2_limited_15",
+    "baqian_w2_standard_20",
+    "baqian_w2_limited_14",
+    "baqian_w2_special_12",
+    "baqian_w2_standard_19",
+    "baqian_w1_limited_05",
+    "baqian_w1_standard_07",
+    "baqian_w1_standard_08",
+    "baqian_w1_standard_09",
+    "baqian_w1_standard_10",
+    "baqian_w2_special_13",
+    "baqian_w1_limited_04",
+    "baqian_w1_limited_06",
+    "baqian_w2_limited_16",
+    "baqian_w2_standard_17",
+    "baqian_w2_standard_18"
+   ],
+   "allies": [
+    "wuhei"
+   ]
+  },
+  "validate": {
+   "ok": true,
+   "errors": [],
+   "hard": [],
+   "stats": {
+    "total": 40,
+    "main_cards": 40,
+    "ally_cards": 0,
+    "minor_cards": 0,
+    "other_nations": [
+     "wuhei"
+    ],
+    "avg_cost": 2.1,
+    "weight_rating": 1.7,
+    "unit_count": 26
+   }
+  }
+ },
+ {
+  "key": "wuhei_fortress",
+  "name": "堡垒反击",
+  "style": "守护伏击 / 反制防守",
+  "desc": "守护与伏击单位站住阵脚，靠反制炮击化解对手指令，稳住场面后以大怪反推。适合新手学习防守节奏。",
+  "main": "wuhei",
+  "deck": {
+   "hq": "hq_wuhei",
+   "main": "wuhei",
+   "cards": [
+    "wuhei_w1_limited_06",
+    "dalei_w1_limited_06",
+    "wuhei_w1_limited_04",
+    "dalei_w1_standard_10",
+    "wuhei_w1_standard_09",
+    "wuhei_w2_limited_15",
+    "dalei_w1_special_03",
+    "wuhei_w1_limited_05",
+    "wuhei_w1_special_02",
+    "wuhei_w1_special_03",
+    "dalei_w2_special_13",
+    "wuhei_w2_special_12",
+    "dalei_w1_limited_04",
+    "dalei_w1_standard_07",
+    "dalei_w1_standard_08",
+    "wuhei_w1_standard_07",
+    "dalei_w1_limited_05",
+    "dalei_w2_standard_18",
+    "wuhei_w1_standard_08",
+    "dalei_w1_standard_09",
+    "wuhei_w1_standard_10",
+    "wuhei_w2_limited_14",
+    "wuhei_w2_standard_17",
+    "wuhei_w2_limited_16",
+    "wuhei_w2_standard_18",
+    "wuhei_w2_standard_20",
+    "wuhei_w2_standard_19",
+    "wuhei_w1_limited_05",
+    "wuhei_w1_special_02",
+    "wuhei_w2_special_12",
+    "wuhei_w1_limited_04",
+    "wuhei_w1_limited_06",
+    "wuhei_w1_standard_07",
+    "wuhei_w1_standard_09",
+    "wuhei_w2_limited_14",
+    "wuhei_w2_limited_16",
+    "wuhei_w2_standard_17",
+    "wuhei_w2_standard_18",
+    "wuhei_w1_special_03",
+    "wuhei_w1_standard_08"
+   ],
+   "allies": [
+    "dalei"
+   ]
+  },
+  "validate": {
+   "ok": true,
+   "errors": [],
+   "hard": [],
+   "stats": {
+    "total": 40,
+    "main_cards": 40,
+    "ally_cards": 0,
+    "minor_cards": 0,
+    "other_nations": [
+     "dalei"
+    ],
+    "avg_cost": 2.1,
+    "weight_rating": 1.7,
+    "unit_count": 20
+   }
+  }
+ },
+ {
+  "key": "najia_air",
+  "name": "空中优势",
+  "style": "战斗机群 / 制空压制",
+  "desc": "大量战斗机与轰炸机控制任意阵线，拦截敌方轰炸机；配合闪击步兵抢前线，靠空中压制滚雪球。",
+  "main": "najia",
+  "deck": {
+   "hq": "hq_najia",
+   "main": "najia",
+   "cards": [
+    "yixiwei_w2_special_13",
+    "yixiwei_w1_limited_06",
+    "najia_w1_limited_05",
+    "yixiwei_w1_limited_05",
+    "najia_w1_standard_07",
+    "najia_w1_standard_10",
+    "yixiwei_w1_standard_10",
+    "yixiwei_w1_standard_07",
+    "najia_w1_special_02",
+    "najia_w1_limited_04",
+    "najia_w1_standard_08",
+    "yixiwei_w1_standard_08",
+    "yixiwei_w2_limited_15",
+    "yixiwei_w2_limited_16",
+    "yixiwei_w2_special_12",
+    "najia_w1_limited_06",
+    "yixiwei_w1_special_02",
+    "najia_w1_standard_09",
+    "najia_w2_limited_14",
+    "najia_w1_elite_01",
+    "najia_w2_standard_20",
+    "najia_w2_limited_15",
+    "najia_w2_limited_16",
+    "najia_w2_special_13",
+    "najia_w2_standard_17",
+    "najia_w2_standard_18",
+    "najia_w2_standard_19",
+    "najia_w2_special_12",
+    "najia_w1_special_03",
+    "najia_w2_elite_11",
+    "najia_w1_limited_04",
+    "najia_w1_limited_05",
+    "najia_w1_limited_06",
+    "najia_w1_standard_07",
+    "najia_w1_standard_08",
+    "najia_w1_standard_10",
+    "najia_w2_limited_15",
+    "najia_w2_standard_20",
+    "najia_w1_special_02",
+    "najia_w1_standard_09"
+   ],
+   "allies": [
+    "yixiwei"
+   ]
+  },
+  "validate": {
+   "ok": true,
+   "errors": [],
+   "hard": [],
+   "stats": {
+    "total": 40,
+    "main_cards": 40,
+    "ally_cards": 0,
+    "minor_cards": 0,
+    "other_nations": [
+     "yixiwei"
+    ],
+    "avg_cost": 2.48,
+    "weight_rating": 1.7,
+    "unit_count": 26
+   }
+  }
+ },
+ {
+  "key": "dalei_rush",
+  "name": "潮涌快攻",
+  "style": "低费铺场 / 山地推进",
+  "desc": "1~3 费单位密集铺场，山地步兵互相叠加 +1/+1；低费指令清场与抽牌，快速建立场面优势。",
+  "main": "dalei",
+  "deck": {
+   "hq": "hq_dalei",
+   "main": "dalei",
+   "cards": [
+    "dalei_w2_standard_18",
+    "dalei_w1_limited_06",
+    "dalei_w1_standard_10",
+    "moguo_w1_limited_04",
+    "moguo_w1_limited_05",
+    "dalei_w2_limited_14",
+    "moguo_w2_limited_16",
+    "moguo_w1_standard_09",
+    "moguo_w2_standard_20",
+    "dalei_w2_standard_20",
+    "moguo_w2_standard_18",
+    "moguo_w1_elite_01",
+    "dalei_w1_elite_01",
+    "dalei_w2_special_13",
+    "dalei_w2_standard_19",
+    "moguo_w2_special_13",
+    "moguo_w2_limited_14",
+    "moguo_w2_elite_11",
+    "dalei_w1_limited_05",
+    "dalei_w2_special_12",
+    "dalei_w1_standard_09",
+    "dalei_w1_special_03",
+    "dalei_w1_limited_04",
+    "dalei_w1_standard_07",
+    "dalei_w1_standard_08",
+    "dalei_w1_special_02",
+    "dalei_w2_limited_15",
+    "dalei_w1_limited_06",
+    "dalei_w1_special_03",
+    "dalei_w1_limited_04",
+    "dalei_w1_limited_05",
+    "dalei_w1_standard_07",
+    "dalei_w1_standard_08",
+    "dalei_w1_standard_10",
+    "dalei_w2_elite_11",
+    "dalei_w2_limited_15",
+    "dalei_w2_standard_18",
+    "dalei_w1_standard_09",
+    "dalei_w2_limited_16",
+    "dalei_w2_standard_17"
+   ],
+   "allies": [
+    "moguo"
+   ]
+  },
+  "validate": {
+   "ok": true,
+   "errors": [],
+   "hard": [],
+   "stats": {
+    "total": 40,
+    "main_cards": 40,
+    "ally_cards": 0,
+    "minor_cards": 0,
+    "other_nations": [
+     "moguo"
+    ],
+    "avg_cost": 2.55,
+    "weight_rating": 1.7,
+    "unit_count": 22
+   }
+  }
+ },
+ {
+  "key": "yixiwei_counter",
+  "name": "铁壁反制",
+  "style": "反制控制 / 闪击抢线",
+  "desc": "四种反制卡覆盖敌方指令、部署与攻击，配合闪击单位抢线；控制对手节奏的同时稳步铺场。",
+  "main": "yixiwei",
+  "deck": {
+   "hq": "hq_yixiwei",
+   "main": "yixiwei",
+   "cards": [
+    "yixiwei_w1_limited_05",
+    "yixiwei_w1_limited_06",
+    "yixiwei_w2_special_13",
+    "baqian_w1_standard_09",
+    "baqian_w1_standard_10",
+    "baqian_w1_limited_06",
+    "yixiwei_w2_limited_15",
+    "yixiwei_w2_special_12",
+    "yixiwei_w1_limited_04",
+    "yixiwei_w1_special_03",
+    "baqian_w1_limited_04",
+    "yixiwei_w1_special_02",
+    "yixiwei_w1_standard_10",
+    "baqian_w1_limited_05",
+    "yixiwei_w1_standard_07",
+    "baqian_w1_elite_01",
+    "baqian_w1_standard_07",
+    "baqian_w1_standard_08",
+    "baqian_w2_special_13",
+    "yixiwei_w1_standard_08",
+    "yixiwei_w2_limited_16",
+    "baqian_w2_standard_20",
+    "yixiwei_w2_standard_17",
+    "yixiwei_w2_standard_19",
+    "yixiwei_w1_standard_09",
+    "yixiwei_w2_elite_11",
+    "yixiwei_w2_standard_18",
+    "yixiwei_w2_standard_20",
+    "yixiwei_w1_elite_01",
+    "yixiwei_w2_limited_14",
+    "yixiwei_w1_standard_07",
+    "yixiwei_w1_limited_05",
+    "yixiwei_w1_limited_06",
+    "yixiwei_w1_special_02",
+    "yixiwei_w1_standard_08",
+    "yixiwei_w1_standard_10",
+    "yixiwei_w2_limited_15",
+    "yixiwei_w2_limited_16",
+    "yixiwei_w2_special_12",
+    "yixiwei_w2_special_13"
+   ],
+   "allies": [
+    "baqian"
+   ]
+  },
+  "validate": {
+   "ok": true,
+   "errors": [],
+   "hard": [],
+   "stats": {
+    "total": 40,
+    "main_cards": 40,
+    "ally_cards": 0,
+    "minor_cards": 0,
+    "other_nations": [
+     "baqian"
+    ],
+    "avg_cost": 2.17,
+    "weight_rating": 1.7,
+    "unit_count": 26
+   }
+  }
+ },
+ {
+  "key": "moguo_death",
+  "name": "亡计海军",
+  "style": "伏击烟幕 / 亡计交换",
+  "desc": "伏击与烟幕单位保护战线，靠亡计与召集效果在交换中赚卡；低费指令补足解场与过牌。",
+  "main": "moguo",
+  "deck": {
+   "hq": "hq_moguo",
+   "main": "moguo",
+   "cards": [
+    "moguo_w1_limited_04",
+    "moguo_w1_limited_05",
+    "moguo_w2_limited_16",
+    "moguo_w1_standard_09",
+    "najia_w1_limited_05",
+    "najia_w1_limited_06",
+    "najia_w1_standard_07",
+    "moguo_w2_limited_14",
+    "najia_w2_limited_14",
+    "najia_w2_special_13",
+    "moguo_w1_limited_06",
+    "moguo_w1_standard_08",
+    "moguo_w1_standard_10",
+    "najia_w1_limited_04",
+    "najia_w1_standard_08",
+    "moguo_w2_standard_20",
+    "najia_w1_standard_10",
+    "najia_w2_limited_15",
+    "moguo_w1_special_03",
+    "moguo_w1_standard_07",
+    "najia_w1_standard_09",
+    "moguo_w2_standard_18",
+    "moguo_w1_elite_01",
+    "moguo_w1_special_02",
+    "moguo_w2_standard_19",
+    "moguo_w2_special_13",
+    "moguo_w2_standard_17",
+    "moguo_w2_elite_11",
+    "moguo_w2_special_12",
+    "moguo_w1_limited_06",
+    "moguo_w1_standard_08",
+    "moguo_w1_standard_10",
+    "moguo_w1_limited_04",
+    "moguo_w1_limited_05",
+    "moguo_w1_standard_09",
+    "moguo_w2_limited_16",
+    "moguo_w2_standard_20",
+    "moguo_w1_special_03",
+    "moguo_w1_standard_07",
+    "moguo_w2_limited_14"
+   ],
+   "allies": [
+    "najia"
+   ]
+  },
+  "validate": {
+   "ok": true,
+   "errors": [],
+   "hard": [],
+   "stats": {
+    "total": 40,
+    "main_cards": 40,
+    "ally_cards": 0,
+    "minor_cards": 0,
+    "other_nations": [
+     "najia"
+    ],
+    "avg_cost": 2.5,
+    "weight_rating": 1.7,
+    "unit_count": 23
+   }
+  }
+ }
+]

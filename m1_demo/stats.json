@@ -1,0 +1,61 @@
+{
+  "total_games": 1000,
+  "win_rate": {
+    "player_a": 0.506,
+    "player_b": 0.494
+  },
+  "avg_turns": 4.96,
+  "avg_game_duration_min": 1.98,
+  "card_usage_top10": [
+    {
+      "card_id": "baqian_l2_light_tank_004",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l7_at_gun_014",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l4_medium_tank_007",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l1_submarine_002",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l8_fighter_016",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l8_bomber_015",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l5_light_tank_010",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l7_light_tank_013",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l8_infantry_015",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l8_heavy_tank_016",
+      "usage_rate": 0.5
+    }
+  ],
+  "surrender_rate": 0.0,
+  "lane_win_distribution": [
+    0.483,
+    0.518,
+    0.492,
+    0.515,
+    0.511
+  ],
+  "warnings": [],
+  "warning_count": 0
+}

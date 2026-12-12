@@ -1,0 +1,688 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2039 v2 卡牌分类总表</title><style>
+:root{--bg:#0a0e17;--panel:#111827;--panel2:#1a2332;--line:#243044;--txt:#e6edf3;
+--muted:#8b9bb4;--blue:#3b82f6;--gold:#f0b429;--red:#e5484d;--green:#30a46c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);
+font-family:"JetBrains Mono","Cascadia Code",Consolas,"Microsoft YaHei",monospace;font-size:13px}
+.wrap{max-width:1400px;margin:0 auto;padding:28px 22px 60px}
+h1{font-size:22px;margin:0 0 6px;letter-spacing:2px}
+h1::before{content:"▚ ";color:var(--blue)}
+h2{font-size:15px;margin:30px 0 10px;color:var(--blue);border-left:3px solid var(--blue);
+padding-left:9px;letter-spacing:1px}
+p{margin:4px 0;color:var(--muted);line-height:1.7}
+p.note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);
+padding:8px 12px;color:var(--muted);border-radius:4px}
+li{margin:2px 0 2px 18px;color:var(--txt);line-height:1.7}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;background:var(--panel);
+border:1px solid var(--line);border-radius:6px;overflow:hidden}
+th{background:var(--panel2);color:var(--blue);text-align:left;padding:8px 10px;
+font-weight:600;font-size:12px;white-space:nowrap;border-bottom:1px solid var(--line)}
+td{padding:7px 10px;border-bottom:1px solid rgba(36,48,68,.6);vertical-align:top;line-height:1.6}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:rgba(59,130,246,.07)}
+td.hot{color:var(--gold);font-weight:600}
+.foot{margin-top:34px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+</style></head>
+<body><div class="wrap"><h1>2039 v2 卡牌分类总表</h1>
+<p class="note">本表由 `game/core/cardclass.py` 生成，卡池生成器的数值与效果完全读表落地。</p>
+<h2>一、权重档位</h2>
+<table><thead><tr>
+<th>权重</th>
+<th>定位</th>
+<th>费用区间</th>
+<th>数值系数</th>
+<th>行动费</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr>
+<td class="">1.0</td>
+<td class="">早期</td>
+<td class="">1–2</td>
+<td class="">×1.00</td>
+<td class="">1</td>
+<td class="">低费铺场，效果较弱</td>
+</tr>
+<tr>
+<td class="">2.0</td>
+<td class="">前中期</td>
+<td class="">2–4</td>
+<td class="">×1.00</td>
+<td class="">1</td>
+<td class="">建立阵线</td>
+</tr>
+<tr>
+<td class="">3.0</td>
+<td class="">中期</td>
+<td class="">3–6</td>
+<td class="">×1.05</td>
+<td class="">1</td>
+<td class="">主力交战</td>
+</tr>
+<tr>
+<td class="">4.0</td>
+<td class="">中后期</td>
+<td class="">5–8</td>
+<td class="">×1.10</td>
+<td class="">2</td>
+<td class="">重装与范围效果</td>
+</tr>
+<tr>
+<td class="">5.0</td>
+<td class="">后期</td>
+<td class="">7–10</td>
+<td class="">×1.15</td>
+<td class="">2</td>
+<td class="">终结手段</td>
+</tr>
+</tbody></table>
+<h2>二、稀有度与卡组上限</h2>
+<table><thead><tr>
+<th>稀有度</th>
+<th>卡组同名上限</th>
+<th>主国</th>
+<th>盟国</th>
+<th>卡包每张概率</th>
+</tr></thead><tbody>
+<tr>
+<td class="">精英</td>
+<td class="">1</td>
+<td class="">5</td>
+<td class="">0</td>
+<td class="">3%</td>
+</tr>
+<tr>
+<td class="">特殊</td>
+<td class="">2</td>
+<td class="">10</td>
+<td class="">5</td>
+<td class="">12%</td>
+</tr>
+<tr>
+<td class="">优秀</td>
+<td class="">3</td>
+<td class="">15</td>
+<td class="">8</td>
+<td class="">29%</td>
+</tr>
+<tr>
+<td class="">普通</td>
+<td class="">4</td>
+<td class="">20</td>
+<td class="">12</td>
+<td class="">56%</td>
+</tr>
+</tbody></table>
+<h2>三、单位卡数值表（单位类型只决定数值）</h2>
+<table><thead><tr>
+<th>单位类型</th>
+<th>定位</th>
+<th>数值修正</th>
+<th>攻防偏向</th>
+<th>稀有度</th>
+<th>额外预算</th>
+<th>带效果率</th>
+<th>实际张数</th>
+</tr></thead><tbody>
+<tr>
+<td class="">步兵</td>
+<td class="">前线基石 —— 占场、守护、推进</td>
+<td class="">2</td>
+<td class="">0.5</td>
+<td class="">精英</td>
+<td class="">+4</td>
+<td class="">100%</td>
+<td class="">8</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">特殊</td>
+<td class="">+2</td>
+<td class="">72%</td>
+<td class="">24</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">优秀</td>
+<td class="">+1</td>
+<td class="">34%</td>
+<td class="">24</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">普通</td>
+<td class="">+0</td>
+<td class="">14%</td>
+<td class="">25</td>
+</tr>
+<tr>
+<td class="">坦克</td>
+<td class="">装甲突击 —— 高攻、可移动后攻击</td>
+<td class="">0</td>
+<td class="">0.58</td>
+<td class="">精英</td>
+<td class="">+4</td>
+<td class="">100%</td>
+<td class="">4</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">特殊</td>
+<td class="">+2</td>
+<td class="">72%</td>
+<td class="">13</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">优秀</td>
+<td class="">+1</td>
+<td class="">34%</td>
+<td class="">15</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">普通</td>
+<td class="">+0</td>
+<td class="">14%</td>
+<td class="">24</td>
+</tr>
+<tr>
+<td class="">火炮</td>
+<td class="">远程压制 —— 无视守护、攻击不受反击</td>
+<td class="">-3</td>
+<td class="">0.7</td>
+<td class="">精英</td>
+<td class="">+4</td>
+<td class="">100%</td>
+<td class="">1</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">特殊</td>
+<td class="">+2</td>
+<td class="">72%</td>
+<td class="">8</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">优秀</td>
+<td class="">+1</td>
+<td class="">34%</td>
+<td class="">26</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">普通</td>
+<td class="">+0</td>
+<td class="">14%</td>
+<td class="">18</td>
+</tr>
+<tr>
+<td class="">战斗机</td>
+<td class="">制空与拦截 —— 拦截轰炸机、反制空中威胁</td>
+<td class="">-2</td>
+<td class="">0.55</td>
+<td class="">精英</td>
+<td class="">+4</td>
+<td class="">100%</td>
+<td class="">8</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">特殊</td>
+<td class="">+2</td>
+<td class="">72%</td>
+<td class="">13</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">优秀</td>
+<td class="">+1</td>
+<td class="">34%</td>
+<td class="">13</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">普通</td>
+<td class="">+0</td>
+<td class="">14%</td>
+<td class="">13</td>
+</tr>
+<tr>
+<td class="">轰炸机</td>
+<td class="">战略打击 —— 高攻、无视守护、攻击不受反击</td>
+<td class="">-3</td>
+<td class="">0.75</td>
+<td class="">精英</td>
+<td class="">+5</td>
+<td class="">100%</td>
+<td class="">0</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">特殊</td>
+<td class="">+3</td>
+<td class="">72%</td>
+<td class="">3</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">优秀</td>
+<td class="">+1</td>
+<td class="">34%</td>
+<td class="">15</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">普通</td>
+<td class="">+0</td>
+<td class="">14%</td>
+<td class="">18</td>
+</tr>
+<tr>
+<td class="">直升机</td>
+<td class="">邻线压制 —— 攻击不受反击，但被攻击时仍反击</td>
+<td class="">-1</td>
+<td class="">0.68</td>
+<td class="">精英</td>
+<td class="">+4</td>
+<td class="">100%</td>
+<td class="">1</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">特殊</td>
+<td class="">+2</td>
+<td class="">72%</td>
+<td class="">4</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">优秀</td>
+<td class="">+1</td>
+<td class="">34%</td>
+<td class="">10</td>
+</tr>
+<tr>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">&nbsp;</td>
+<td class="">普通</td>
+<td class="">+0</td>
+<td class="">14%</td>
+<td class="">11</td>
+</tr>
+</tbody></table>
+<p>### 关键词公共池（按稀有度，与单位类型无关）</p>
+<table><thead><tr>
+<th>稀有度</th>
+<th>关键词池</th>
+</tr></thead><tbody>
+<tr>
+<td class="">精英</td>
+<td class="">闪击、奋战、守护、冲击、重甲、伏击、烟幕、动员、亡计</td>
+</tr>
+<tr>
+<td class="">特殊</td>
+<td class="">闪击、奋战、守护、冲击、重甲、伏击、烟幕、动员、亡计</td>
+</tr>
+<tr>
+<td class="">优秀</td>
+<td class="">闪击、奋战、守护、冲击、重甲、伏击、烟幕、动员</td>
+</tr>
+<tr>
+<td class="">普通</td>
+<td class="">闪击、奋战、守护、冲击、重甲、伏击、烟幕、动员</td>
+</tr>
+</tbody></table>
+<p class="note">生成时与该单位类型允许的关键词列表（`rules.KW_ALLOWED_TYPES`）求交集后再抽取。</p>
+<p>### 效果脚本公共池（按稀有度，与单位类型无关）</p>
+<table><thead><tr>
+<th>稀有度</th>
+<th>效果池</th>
+</tr></thead><tbody>
+<tr>
+<td class="">精英</td>
+<td class="">部署·抽牌、部署·自身强化、部署·直伤、部署·条件强化、部署·弃牌、部署·授予卡组顶效果、部署·扩张指挥点槽、部署·破坏敌方指挥点槽、亡计·直伤、亡计·削弱、亡计·群体伤害、亡计·扩张指挥点槽、抽取·临时指挥点、抽取·扩张指挥点槽</td>
+</tr>
+<tr>
+<td class="">特殊</td>
+<td class="">部署·抽牌、部署·自身强化、部署·直伤、部署·条件强化、部署·弃牌、部署·授予卡组顶效果、部署·扩张指挥点槽、部署·破坏敌方指挥点槽、亡计·直伤、亡计·削弱、亡计·群体伤害、抽取·临时指挥点、抽取·扩张指挥点槽</td>
+</tr>
+<tr>
+<td class="">优秀</td>
+<td class="">部署·抽牌、部署·自身强化、部署·直伤、部署·条件强化、部署·弃牌、部署·扩张指挥点槽、亡计·直伤、亡计·削弱、抽取·临时指挥点、抽取·扩张指挥点槽</td>
+</tr>
+<tr>
+<td class="">普通</td>
+<td class="">部署·抽牌、部署·自身强化、部署·直伤、部署·条件强化、部署·弃牌、亡计·直伤、亡计·削弱、抽取·临时指挥点</td>
+</tr>
+</tbody></table>
+<h2>四、指令卡分类表</h2>
+<table><thead><tr>
+<th>类别</th>
+<th>效果</th>
+<th>参数(W1→W5)</th>
+<th>费用(W1→W5)</th>
+<th>精英权重</th>
+<th>特殊</th>
+<th>优秀</th>
+<th>普通</th>
+<th>实际张数</th>
+</tr></thead><tbody>
+<tr>
+<td class="">直接伤害</td>
+<td class="">对一个敌方单位造成 {p} 点伤害</td>
+<td class="">2→6</td>
+<td class="">2→6</td>
+<td class="">1</td>
+<td class="">3</td>
+<td class="">4</td>
+<td class="">5</td>
+<td class="">25</td>
+</tr>
+<tr>
+<td class="">范围伤害</td>
+<td class="">对前线所有敌方单位各造成 {p} 点伤害</td>
+<td class="">1→3</td>
+<td class="">3→7</td>
+<td class="">3</td>
+<td class="">3</td>
+<td class="">2</td>
+<td class="">1</td>
+<td class="">7</td>
+</tr>
+<tr>
+<td class="">硬解场</td>
+<td class="">消灭一个敌方单位</td>
+<td class="">0→0</td>
+<td class="">6→10</td>
+<td class="">5</td>
+<td class="">3</td>
+<td class="">1</td>
+<td class="">0</td>
+<td class="">2</td>
+</tr>
+<tr>
+<td class="">增益</td>
+<td class="">使一个友方单位获得 +{p}/+{p}</td>
+<td class="">1→3</td>
+<td class="">1→4</td>
+<td class="">1</td>
+<td class="">3</td>
+<td class="">4</td>
+<td class="">5</td>
+<td class="">11</td>
+</tr>
+<tr>
+<td class="">过牌</td>
+<td class="">抽 {p} 张牌</td>
+<td class="">1→3</td>
+<td class="">1→4</td>
+<td class="">2</td>
+<td class="">3</td>
+<td class="">4</td>
+<td class="">4</td>
+<td class="">18</td>
+</tr>
+<tr>
+<td class="">临时指挥点</td>
+<td class="">本回合临时获得 {p} 点指挥点</td>
+<td class="">2→4</td>
+<td class="">1→3</td>
+<td class="">1</td>
+<td class="">2</td>
+<td class="">3</td>
+<td class="">4</td>
+<td class="">12</td>
+</tr>
+<tr>
+<td class="">指挥点槽·扩张</td>
+<td class="">获得 {p} 个指挥点槽：本局你的指挥点上限永久 +{p}（最高 12），并立即补满至新上限</td>
+<td class="">1→1</td>
+<td class="">2→3</td>
+<td class="">5</td>
+<td class="">4</td>
+<td class="">3</td>
+<td class="">1</td>
+<td class="">8</td>
+</tr>
+<tr>
+<td class="">指挥点槽·破坏</td>
+<td class="">摧毁敌方 {p} 个指挥点槽：敌方的指挥点上限永久 -{p}，其当前指挥点一并削减</td>
+<td class="">1→2</td>
+<td class="">2→6</td>
+<td class="">5</td>
+<td class="">4</td>
+<td class="">2</td>
+<td class="">0</td>
+<td class="">1</td>
+</tr>
+<tr>
+<td class="">总部续航</td>
+<td class="">我方总部恢复 {p} 点防御力</td>
+<td class="">4→10</td>
+<td class="">2→5</td>
+<td class="">2</td>
+<td class="">3</td>
+<td class="">4</td>
+<td class="">4</td>
+<td class="">9</td>
+</tr>
+<tr>
+<td class="">直击总部</td>
+<td class="">对敌方总部造成 {p} 点伤害</td>
+<td class="">2→6</td>
+<td class="">3→7</td>
+<td class="">4</td>
+<td class="">3</td>
+<td class="">2</td>
+<td class="">1</td>
+<td class="">4</td>
+</tr>
+<tr>
+<td class="">软解场</td>
+<td class="">使一个敌方单位返回其所有者手牌</td>
+<td class="">0→0</td>
+<td class="">3→6</td>
+<td class="">3</td>
+<td class="">3</td>
+<td class="">3</td>
+<td class="">2</td>
+<td class="">13</td>
+</tr>
+<tr>
+<td class="">控制</td>
+<td class="">压制一个敌方单位（下回合无法行动）</td>
+<td class="">0→0</td>
+<td class="">2→5</td>
+<td class="">1</td>
+<td class="">2</td>
+<td class="">3</td>
+<td class="">4</td>
+<td class="">16</td>
+</tr>
+</tbody></table>
+<p>指令卡合计 **153** 张。</p>
+<h2>五、反制卡分类表</h2>
+<table><thead><tr>
+<th>类别</th>
+<th>触发</th>
+<th>效果</th>
+<th>参数(W1→W5)</th>
+<th>费用(W1→W5)</th>
+<th>实际张数</th>
+</tr></thead><tbody>
+<tr>
+<td class="">反击反制</td>
+<td class="">敌方单位发起攻击时</td>
+<td class="">对攻击的敌方单位造成 {p} 点伤害</td>
+<td class="">1→3</td>
+<td class="">2→4</td>
+<td class="">21</td>
+</tr>
+<tr>
+<td class="">指令反制</td>
+<td class="">敌方使用指令时</td>
+<td class="">抵消该指令并抽 1 张牌</td>
+<td class="">0→0</td>
+<td class="">3→5</td>
+<td class="">18</td>
+</tr>
+<tr>
+<td class="">部署反制</td>
+<td class="">敌方部署单位时</td>
+<td class="">对该单位造成 {p} 点伤害</td>
+<td class="">1→3</td>
+<td class="">2→4</td>
+<td class="">9</td>
+</tr>
+</tbody></table>
+<p>反制卡合计 **48** 张。</p>
+<h2>六、效果脚本清单</h2>
+<table><thead><tr>
+<th>脚本</th>
+<th>触发器</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr>
+<td class="">部署·抽牌</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;draw&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;self&#x27;&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·自身强化</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;buff&#x27;, &#x27;target&#x27;: &#x27;self&#x27;, &#x27;atk&#x27;: 1, &#x27;hp&#x27;: 2&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·直伤</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;damage&#x27;, &#x27;target&#x27;: &#x27;{&#x27;&#x27;of&#x27;: &#x27;enemies&#x27;, &#x27;pick&#x27;: &#x27;random&#x27;&#x27;}&#x27;, &#x27;value&#x27;: 2&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·条件强化</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;if&#x27;, &#x27;cond&#x27;: &#x27;{&#x27;&#x27;scope&#x27;: &#x27;allies&#x27;, &#x27;field&#x27;: &#x27;atk&#x27;, &#x27;op&#x27;: &#x27;&lt;=&#x27;, &#x27;value&#x27;: 5&#x27;}&#x27;, &#x27;then&#x27;: [&#x27;{&#x27;&#x27;op&#x27;: &#x27;buff&#x27;, &#x27;target&#x27;: &#x27;self&#x27;, &#x27;atk&#x27;: 1, &#x27;hp&#x27;: 2&#x27;}&#x27;]&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·条件弃牌</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;if&#x27;, &#x27;cond&#x27;: &#x27;{&#x27;&#x27;scope&#x27;: &#x27;enemies&#x27;, &#x27;field&#x27;: &#x27;unit_type&#x27;, &#x27;op&#x27;: &#x27;==&#x27;, &#x27;value&#x27;: &#x27;fighter&#x27;&#x27;}&#x27;, &#x27;then&#x27;: [&#x27;{&#x27;&#x27;op&#x27;: &#x27;discard_random&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;enemy&#x27;&#x27;}&#x27;]&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·弃牌</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;discard_random&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;enemy&#x27;&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·授予卡组顶效果</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;grant&#x27;, &#x27;where&#x27;: &#x27;deck_top_unit&#x27;, &#x27;trigger&#x27;: &#x27;draw&#x27;, &#x27;steps&#x27;: [&#x27;{&#x27;&#x27;op&#x27;: &#x27;draw&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;self&#x27;&#x27;}&#x27;]&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·扩张指挥点槽</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;gain_slot&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;self&#x27;&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">部署·破坏敌方指挥点槽</td>
+<td class="">deploy</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;destroy_slot&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;enemy&#x27;&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">亡计·直伤</td>
+<td class="">death</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;damage&#x27;, &#x27;target&#x27;: &#x27;{&#x27;&#x27;of&#x27;: &#x27;enemies&#x27;, &#x27;pick&#x27;: &#x27;random&#x27;&#x27;}&#x27;, &#x27;value&#x27;: 2&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">亡计·削弱</td>
+<td class="">death</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;debuff&#x27;, &#x27;target&#x27;: &#x27;{&#x27;&#x27;of&#x27;: &#x27;enemies&#x27;, &#x27;pick&#x27;: &#x27;random&#x27;&#x27;}&#x27;, &#x27;atk&#x27;: 1, &#x27;hp&#x27;: 1&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">亡计·群体伤害</td>
+<td class="">death</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;damage&#x27;, &#x27;target&#x27;: &#x27;{&#x27;&#x27;of&#x27;: &#x27;enemies&#x27;, &#x27;pick&#x27;: &#x27;all&#x27;&#x27;}&#x27;, &#x27;value&#x27;: 1&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">亡计·扩张指挥点槽</td>
+<td class="">death</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;gain_slot&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;self&#x27;&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">抽取·临时指挥点</td>
+<td class="">draw</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;gain_kredits&#x27;, &#x27;n&#x27;: 1&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">抽取·扩张指挥点槽</td>
+<td class="">draw</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;gain_slot&#x27;, &#x27;n&#x27;: 1, &#x27;side&#x27;: &#x27;self&#x27;&#x27;}&#x27;]</td>
+</tr>
+<tr>
+<td class="">抽取·强化</td>
+<td class="">draw</td>
+<td class="">[&#x27;{&#x27;&#x27;op&#x27;: &#x27;buff&#x27;, &#x27;target&#x27;: &#x27;self&#x27;, &#x27;atk&#x27;: 1, &#x27;hp&#x27;: 1&#x27;}&#x27;]</td>
+</tr>
+</tbody></table>
+<h2>七、卡池实际统计</h2>
+<li>总卡数：**506**（含 6 张总部）</li>
+<li>按种类：单位 299 / 指令 153 / 反制 48</li>
+<li>按稀有度：精英 30 / 特殊 100 / 优秀 154 / 普通 222</li>
+<li>带效果脚本：110 张（deploy 58 / death 27 / attack_kill 4 / draw 12 / ally_deploy 3 / attack 2 / slot_gain 2 / turn_start 3 / move_front 1 / ally_add 1 / enemy_draw 1 / damaged 1 / attack_hq 1 / targeted_by_order 1 / attacked 1）</li>
+<div class="foot">2039 v2 · 卡牌分类总表 · 由 game/core/cardclass.py 生成 · 修改数值请直接改该表后重新生成卡池</div>
+</div></body></html>

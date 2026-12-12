@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #0a0e17;
+    --bg-secondary: #111827;
+    --bg-card: #1a2332;
+    --border-color: #2d3a4a;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --accent-blue: #3b82f6;
+    --accent-red: #ef4444;
+    --accent-green: #22c55e;
+    --accent-yellow: #eab308;
+    --accent-purple: #a855f7;
+  }
+
+  body {
+    @apply bg-[#0a0e17] text-[#e2e8f0] font-mono;
+    width: 1280px;
+    height: 720px;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  #app {
+    @apply w-full h-full flex flex-col;
+  }
+}
+
+/* 车道对战网格 */
+.battle-lane {
+  @apply flex flex-col items-center gap-1 border border-[#2d3a4a] rounded-lg p-2 bg-[#111827];
+  min-width: 140px;
+}
+.battle-lane.win  { @apply border-green-500 bg-green-900/20; }
+.battle-lane.loss { @apply border-red-500 bg-red-900/20; }
+
+/* 卡牌组件 */
+.card-preview {
+  @apply border border-[#2d3a4a] rounded-lg p-2 bg-[#1a2332] cursor-pointer
+         hover:border-blue-500 hover:shadow-md hover:shadow-blue-500/20
+         transition-all duration-150;
+  width: 80px; height: 120px;
+}
+.card-preview.selected { @apply border-blue-400 shadow-lg shadow-blue-400/30; }
+.card-preview.played   { @apply border-zinc-600 opacity-40 cursor-not-allowed; }
+
+/* 按钮体系 */
+.btn { @apply px-4 py-2 rounded-lg font-bold transition-colors duration-150 disabled:opacity-40; }
+.btn-primary { @apply bg-blue-600 hover:bg-blue-500 text-white; }
+.btn-danger  { @apply bg-red-600 hover:bg-red-500 text-white; }
+.btn-success { @apply bg-green-600 hover:bg-green-500 text-white; }
+.btn-ghost   { @apply bg-transparent border border-[#2d3a4a] text-[#94a3b8] hover:border-blue-500 hover:text-white; }
+
+/* 输入 */
+.input-dark {
+  @apply w-full px-3 py-2 bg-[#111827] border border-[#2d3a4a] rounded-lg
+         text-[#e2e8f0] placeholder-[#475569] focus:border-blue-500 focus:outline-none;
+}
+
+/* 卡片面板 */
+.panel {
+  @apply bg-[#111827] border border-[#2d3a4a] rounded-xl p-4;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0e17; }
+::-webkit-scrollbar-thumb { background: #2d3a4a; border-radius: 3px; }

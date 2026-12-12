@@ -1,0 +1,63 @@
+{
+  "total_games": 1000,
+  "win_rate": {
+    "player_a": 0.647,
+    "player_b": 0.353
+  },
+  "avg_turns": 1.0,
+  "avg_game_duration_min": 1.5,
+  "card_usage_top10": [
+    {
+      "card_id": "baqian_l3_fighter_006",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l7_battleship_014",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l4_medium_tank_008",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l1_light_tank_002",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l5_missile_010",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l7_medium_tank_014",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l4_bomber_007",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l8_submarine_015",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l1_heavy_tank_001",
+      "usage_rate": 0.5
+    },
+    {
+      "card_id": "baqian_l7_heavy_tank_013",
+      "usage_rate": 0.5
+    }
+  ],
+  "surrender_rate": 0.0,
+  "lane_win_distribution": [
+    0.583,
+    0.603,
+    0.573,
+    0.56,
+    0.585
+  ],
+  "warnings": [
+    "AI策略偏强：naive 胜率 64.7%"
+  ],
+  "warning_count": 1
+}

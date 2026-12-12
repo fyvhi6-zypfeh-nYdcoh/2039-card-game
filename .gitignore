@@ -1,0 +1,38 @@
+# ---- 依赖 ----
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- 原始美术素材（体积大，另行归档，不进仓库） ----
+_cardart_raw/
+_cardart_pilot/
+
+# ---- 运行时会话 / 临时目录 ----
+sessions/
+_tmp_sizecheck/
+backups/
+logs/
+
+# ---- 内部记忆与工具数据 ----
+memory/
+.workbuddy/
+.agents/
+
+# ---- 本地玩家存档（含个人数据） ----
+data/profile_*.json
+data/decks_*.json
+data/accounts.json
+data/sessions.json
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ---- 日志与临时截图 ----
+*.log
+v2_web/*.png

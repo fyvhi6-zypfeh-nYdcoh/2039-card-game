@@ -1,0 +1,2522 @@
+[
+ {
+  "id": "baqian_infantry",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "baqian_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_infantry"
+ },
+ {
+  "id": "baqian_light_tank",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "baqian_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_light_tank"
+ },
+ {
+  "id": "baqian_medium_tank",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "baqian_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_medium_tank"
+ },
+ {
+  "id": "baqian_heavy_tank",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "baqian_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_heavy_tank"
+ },
+ {
+  "id": "baqian_missile",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "baqian_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_missile"
+ },
+ {
+  "id": "baqian_submarine",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "baqian_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_submarine"
+ },
+ {
+  "id": "baqian_carrier",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "baqian_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_carrier"
+ },
+ {
+  "id": "baqian_battleship",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "baqian_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_battleship"
+ },
+ {
+  "id": "baqian_aa_gun",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "baqian_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_aa_gun"
+ },
+ {
+  "id": "baqian_at_gun",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "baqian_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_at_gun"
+ },
+ {
+  "id": "baqian_fighter",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "baqian_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_fighter"
+ },
+ {
+  "id": "baqian_bomber",
+  "country_id": 13,
+  "country_name": "白迁共制共和国",
+  "cdir": "baqian",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "baqian_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。西欧法兰西风格部队，数码迷彩与优雅金属线条，蓝白红徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baqian_bomber"
+ },
+ {
+  "id": "yixiweiya_infantry",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "yixiweiya_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_infantry"
+ },
+ {
+  "id": "yixiweiya_light_tank",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "yixiweiya_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_light_tank"
+ },
+ {
+  "id": "yixiweiya_medium_tank",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "yixiweiya_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_medium_tank"
+ },
+ {
+  "id": "yixiweiya_heavy_tank",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "yixiweiya_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_heavy_tank"
+ },
+ {
+  "id": "yixiweiya_missile",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "yixiweiya_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_missile"
+ },
+ {
+  "id": "yixiweiya_submarine",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "yixiweiya_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_submarine"
+ },
+ {
+  "id": "yixiweiya_carrier",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "yixiweiya_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_carrier"
+ },
+ {
+  "id": "yixiweiya_battleship",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "yixiweiya_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_battleship"
+ },
+ {
+  "id": "yixiweiya_aa_gun",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "yixiweiya_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_aa_gun"
+ },
+ {
+  "id": "yixiweiya_at_gun",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "yixiweiya_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_at_gun"
+ },
+ {
+  "id": "yixiweiya_fighter",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "yixiweiya_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_fighter"
+ },
+ {
+  "id": "yixiweiya_bomber",
+  "country_id": 14,
+  "country_name": "伊希维亚",
+  "cdir": "yixiweiya",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "yixiweiya_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。英伦风格部队，皇家海军深蓝涂装与多地形迷彩，白船锚徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yixiweiya_bomber"
+ },
+ {
+  "id": "naga_infantry",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "naga_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_infantry"
+ },
+ {
+  "id": "naga_light_tank",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "naga_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_light_tank"
+ },
+ {
+  "id": "naga_medium_tank",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "naga_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_medium_tank"
+ },
+ {
+  "id": "naga_heavy_tank",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "naga_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_heavy_tank"
+ },
+ {
+  "id": "naga_missile",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "naga_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_missile"
+ },
+ {
+  "id": "naga_submarine",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "naga_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_submarine"
+ },
+ {
+  "id": "naga_carrier",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "naga_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_carrier"
+ },
+ {
+  "id": "naga_battleship",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "naga_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_battleship"
+ },
+ {
+  "id": "naga_aa_gun",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "naga_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_aa_gun"
+ },
+ {
+  "id": "naga_at_gun",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "naga_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_at_gun"
+ },
+ {
+  "id": "naga_fighter",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "naga_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_fighter"
+ },
+ {
+  "id": "naga_bomber",
+  "country_id": 16,
+  "country_name": "拿加共和国",
+  "cdir": "naga",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "naga_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。北国严寒风格部队，雪地白绿迷彩与厚重棱角装甲，红星徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "naga_bomber"
+ },
+ {
+  "id": "moguo_infantry",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "moguo_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_infantry"
+ },
+ {
+  "id": "moguo_light_tank",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "moguo_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_light_tank"
+ },
+ {
+  "id": "moguo_medium_tank",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "moguo_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_medium_tank"
+ },
+ {
+  "id": "moguo_heavy_tank",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "moguo_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_heavy_tank"
+ },
+ {
+  "id": "moguo_missile",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "moguo_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_missile"
+ },
+ {
+  "id": "moguo_submarine",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "moguo_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_submarine"
+ },
+ {
+  "id": "moguo_carrier",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "moguo_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_carrier"
+ },
+ {
+  "id": "moguo_battleship",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "moguo_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_battleship"
+ },
+ {
+  "id": "moguo_aa_gun",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "moguo_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_aa_gun"
+ },
+ {
+  "id": "moguo_at_gun",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "moguo_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_at_gun"
+ },
+ {
+  "id": "moguo_fighter",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "moguo_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_fighter"
+ },
+ {
+  "id": "moguo_bomber",
+  "country_id": 18,
+  "country_name": "末国",
+  "cdir": "moguo",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "moguo_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方大国风格部队，赤红金纹徽记与数码迷彩。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "moguo_bomber"
+ },
+ {
+  "id": "danbei_infantry",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "danbei_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_infantry"
+ },
+ {
+  "id": "danbei_light_tank",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "danbei_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_light_tank"
+ },
+ {
+  "id": "danbei_medium_tank",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "danbei_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_medium_tank"
+ },
+ {
+  "id": "danbei_heavy_tank",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "danbei_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_heavy_tank"
+ },
+ {
+  "id": "danbei_missile",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "danbei_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_missile"
+ },
+ {
+  "id": "danbei_submarine",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "danbei_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_submarine"
+ },
+ {
+  "id": "danbei_carrier",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "danbei_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_carrier"
+ },
+ {
+  "id": "danbei_battleship",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "danbei_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_battleship"
+ },
+ {
+  "id": "danbei_aa_gun",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "danbei_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_aa_gun"
+ },
+ {
+  "id": "danbei_at_gun",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "danbei_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_at_gun"
+ },
+ {
+  "id": "danbei_fighter",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "danbei_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_fighter"
+ },
+ {
+  "id": "danbei_bomber",
+  "country_id": 21,
+  "country_name": "丹北王国",
+  "cdir": "danbei",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "danbei_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。北非沙漠风格部队，沙黄迷彩与烈日荒漠，柏柏尔纹样。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "danbei_bomber"
+ },
+ {
+  "id": "wuheigong_infantry",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "wuheigong_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_infantry"
+ },
+ {
+  "id": "wuheigong_light_tank",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "wuheigong_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_light_tank"
+ },
+ {
+  "id": "wuheigong_medium_tank",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "wuheigong_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_medium_tank"
+ },
+ {
+  "id": "wuheigong_heavy_tank",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "wuheigong_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_heavy_tank"
+ },
+ {
+  "id": "wuheigong_missile",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "wuheigong_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_missile"
+ },
+ {
+  "id": "wuheigong_submarine",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "wuheigong_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_submarine"
+ },
+ {
+  "id": "wuheigong_carrier",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "wuheigong_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_carrier"
+ },
+ {
+  "id": "wuheigong_battleship",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "wuheigong_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_battleship"
+ },
+ {
+  "id": "wuheigong_aa_gun",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "wuheigong_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_aa_gun"
+ },
+ {
+  "id": "wuheigong_at_gun",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "wuheigong_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_at_gun"
+ },
+ {
+  "id": "wuheigong_fighter",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "wuheigong_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_fighter"
+ },
+ {
+  "id": "wuheigong_bomber",
+  "country_id": 28,
+  "country_name": "无黑共和国",
+  "cdir": "wuheigong",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "wuheigong_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美超级大国风格部队，航母打击群血统与数码迷彩，星条徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuheigong_bomber"
+ },
+ {
+  "id": "dalei_infantry",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "dalei_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_infantry"
+ },
+ {
+  "id": "dalei_light_tank",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "dalei_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_light_tank"
+ },
+ {
+  "id": "dalei_medium_tank",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "dalei_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_medium_tank"
+ },
+ {
+  "id": "dalei_heavy_tank",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "dalei_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_heavy_tank"
+ },
+ {
+  "id": "dalei_missile",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "dalei_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_missile"
+ },
+ {
+  "id": "dalei_submarine",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "dalei_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_submarine"
+ },
+ {
+  "id": "dalei_carrier",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "dalei_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_carrier"
+ },
+ {
+  "id": "dalei_battleship",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "dalei_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_battleship"
+ },
+ {
+  "id": "dalei_aa_gun",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "dalei_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_aa_gun"
+ },
+ {
+  "id": "dalei_at_gun",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "dalei_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_at_gun"
+ },
+ {
+  "id": "dalei_fighter",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "dalei_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_fighter"
+ },
+ {
+  "id": "dalei_bomber",
+  "country_id": 17,
+  "country_name": "大累国",
+  "cdir": "dalei",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "dalei_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。轴心血统融合风格部队，精密机械感与铁灰涂装，几何徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "dalei_bomber"
+ },
+ {
+  "id": "jiada_infantry",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "jiada_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_infantry"
+ },
+ {
+  "id": "jiada_light_tank",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "jiada_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_light_tank"
+ },
+ {
+  "id": "jiada_medium_tank",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "jiada_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_medium_tank"
+ },
+ {
+  "id": "jiada_heavy_tank",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "jiada_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_heavy_tank"
+ },
+ {
+  "id": "jiada_missile",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "jiada_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_missile"
+ },
+ {
+  "id": "jiada_submarine",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "jiada_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_submarine"
+ },
+ {
+  "id": "jiada_carrier",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "jiada_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_carrier"
+ },
+ {
+  "id": "jiada_battleship",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "jiada_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_battleship"
+ },
+ {
+  "id": "jiada_aa_gun",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "jiada_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_aa_gun"
+ },
+ {
+  "id": "jiada_at_gun",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "jiada_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_at_gun"
+ },
+ {
+  "id": "jiada_fighter",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "jiada_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_fighter"
+ },
+ {
+  "id": "jiada_bomber",
+  "country_id": 22,
+  "country_name": "加大共和国",
+  "cdir": "jiada",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "jiada_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。北美北方风格部队，极地雪原色调，枫叶徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "jiada_bomber"
+ },
+ {
+  "id": "modongge_infantry",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "modongge_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_infantry"
+ },
+ {
+  "id": "modongge_light_tank",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "modongge_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_light_tank"
+ },
+ {
+  "id": "modongge_medium_tank",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "modongge_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_medium_tank"
+ },
+ {
+  "id": "modongge_heavy_tank",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "modongge_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_heavy_tank"
+ },
+ {
+  "id": "modongge_missile",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "modongge_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_missile"
+ },
+ {
+  "id": "modongge_submarine",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "modongge_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_submarine"
+ },
+ {
+  "id": "modongge_carrier",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "modongge_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_carrier"
+ },
+ {
+  "id": "modongge_battleship",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "modongge_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_battleship"
+ },
+ {
+  "id": "modongge_aa_gun",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "modongge_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_aa_gun"
+ },
+ {
+  "id": "modongge_at_gun",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "modongge_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_at_gun"
+ },
+ {
+  "id": "modongge_fighter",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "modongge_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_fighter"
+ },
+ {
+  "id": "modongge_bomber",
+  "country_id": 24,
+  "country_name": "墨东哥共和国",
+  "cdir": "modongge",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "modongge_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。中美高原风格部队，沙尘城镇与暖褐色调。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "modongge_bomber"
+ },
+ {
+  "id": "baxi_infantry",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "baxi_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_infantry"
+ },
+ {
+  "id": "baxi_light_tank",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "baxi_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_light_tank"
+ },
+ {
+  "id": "baxi_medium_tank",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "baxi_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_medium_tank"
+ },
+ {
+  "id": "baxi_heavy_tank",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "baxi_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_heavy_tank"
+ },
+ {
+  "id": "baxi_missile",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "baxi_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_missile"
+ },
+ {
+  "id": "baxi_submarine",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "baxi_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_submarine"
+ },
+ {
+  "id": "baxi_carrier",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "baxi_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_carrier"
+ },
+ {
+  "id": "baxi_battleship",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "baxi_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_battleship"
+ },
+ {
+  "id": "baxi_aa_gun",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "baxi_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_aa_gun"
+ },
+ {
+  "id": "baxi_at_gun",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "baxi_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_at_gun"
+ },
+ {
+  "id": "baxi_fighter",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "baxi_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_fighter"
+ },
+ {
+  "id": "baxi_bomber",
+  "country_id": 32,
+  "country_name": "巴西",
+  "cdir": "baxi",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "baxi_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美联邦风格部队，热带雨林迷彩。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "baxi_bomber"
+ },
+ {
+  "id": "putaoya_infantry",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "putaoya_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_infantry"
+ },
+ {
+  "id": "putaoya_light_tank",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "putaoya_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_light_tank"
+ },
+ {
+  "id": "putaoya_medium_tank",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "putaoya_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_medium_tank"
+ },
+ {
+  "id": "putaoya_heavy_tank",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "putaoya_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_heavy_tank"
+ },
+ {
+  "id": "putaoya_missile",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "putaoya_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_missile"
+ },
+ {
+  "id": "putaoya_submarine",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "putaoya_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_submarine"
+ },
+ {
+  "id": "putaoya_carrier",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "putaoya_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_carrier"
+ },
+ {
+  "id": "putaoya_battleship",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "putaoya_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_battleship"
+ },
+ {
+  "id": "putaoya_aa_gun",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "putaoya_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_aa_gun"
+ },
+ {
+  "id": "putaoya_at_gun",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "putaoya_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_at_gun"
+ },
+ {
+  "id": "putaoya_fighter",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "putaoya_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_fighter"
+ },
+ {
+  "id": "putaoya_bomber",
+  "country_id": 15,
+  "country_name": "葡萄牙",
+  "cdir": "putaoya",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "putaoya_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。伊比利亚半岛风格部队，大西洋海岸色调，蓝白徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "putaoya_bomber"
+ },
+ {
+  "id": "shihama_infantry",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "shihama_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_infantry"
+ },
+ {
+  "id": "shihama_light_tank",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "shihama_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_light_tank"
+ },
+ {
+  "id": "shihama_medium_tank",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "shihama_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_medium_tank"
+ },
+ {
+  "id": "shihama_heavy_tank",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "shihama_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_heavy_tank"
+ },
+ {
+  "id": "shihama_missile",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "shihama_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_missile"
+ },
+ {
+  "id": "shihama_submarine",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "shihama_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_submarine"
+ },
+ {
+  "id": "shihama_carrier",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "shihama_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_carrier"
+ },
+ {
+  "id": "shihama_battleship",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "shihama_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_battleship"
+ },
+ {
+  "id": "shihama_aa_gun",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "shihama_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_aa_gun"
+ },
+ {
+  "id": "shihama_at_gun",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "shihama_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_at_gun"
+ },
+ {
+  "id": "shihama_fighter",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "shihama_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_fighter"
+ },
+ {
+  "id": "shihama_bomber",
+  "country_id": 33,
+  "country_name": "是哈马",
+  "cdir": "shihama",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "shihama_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。加勒比海岛风格部队，碧海环礁与白色沙滩。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "shihama_bomber"
+ },
+ {
+  "id": "yidali_infantry",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "yidali_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_infantry"
+ },
+ {
+  "id": "yidali_light_tank",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "yidali_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_light_tank"
+ },
+ {
+  "id": "yidali_medium_tank",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "yidali_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_medium_tank"
+ },
+ {
+  "id": "yidali_heavy_tank",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "yidali_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_heavy_tank"
+ },
+ {
+  "id": "yidali_missile",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "yidali_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_missile"
+ },
+ {
+  "id": "yidali_submarine",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "yidali_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_submarine"
+ },
+ {
+  "id": "yidali_carrier",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "yidali_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_carrier"
+ },
+ {
+  "id": "yidali_battleship",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "yidali_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_battleship"
+ },
+ {
+  "id": "yidali_aa_gun",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "yidali_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_aa_gun"
+ },
+ {
+  "id": "yidali_at_gun",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "yidali_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_at_gun"
+ },
+ {
+  "id": "yidali_fighter",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "yidali_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_fighter"
+ },
+ {
+  "id": "yidali_bomber",
+  "country_id": 34,
+  "country_name": "意大利共和国",
+  "cdir": "yidali",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "yidali_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。地中海风格部队，罗马古典浮雕元素与现代涂装混融。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yidali_bomber"
+ },
+ {
+  "id": "yindu_infantry",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "yindu_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_infantry"
+ },
+ {
+  "id": "yindu_light_tank",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "yindu_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_light_tank"
+ },
+ {
+  "id": "yindu_medium_tank",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "yindu_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_medium_tank"
+ },
+ {
+  "id": "yindu_heavy_tank",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "yindu_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_heavy_tank"
+ },
+ {
+  "id": "yindu_missile",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "yindu_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_missile"
+ },
+ {
+  "id": "yindu_submarine",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "yindu_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_submarine"
+ },
+ {
+  "id": "yindu_carrier",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "yindu_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_carrier"
+ },
+ {
+  "id": "yindu_battleship",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "yindu_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_battleship"
+ },
+ {
+  "id": "yindu_aa_gun",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "yindu_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_aa_gun"
+ },
+ {
+  "id": "yindu_at_gun",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "yindu_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_at_gun"
+ },
+ {
+  "id": "yindu_fighter",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "yindu_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_fighter"
+ },
+ {
+  "id": "yindu_bomber",
+  "country_id": 35,
+  "country_name": "印度",
+  "cdir": "yindu",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "yindu_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。南亚风格部队，季风尘土与彩色纹章。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "yindu_bomber"
+ },
+ {
+  "id": "egypt_gambia_infantry",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "egypt_gambia_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_infantry"
+ },
+ {
+  "id": "egypt_gambia_light_tank",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "egypt_gambia_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_light_tank"
+ },
+ {
+  "id": "egypt_gambia_medium_tank",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "egypt_gambia_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_medium_tank"
+ },
+ {
+  "id": "egypt_gambia_heavy_tank",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "egypt_gambia_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_heavy_tank"
+ },
+ {
+  "id": "egypt_gambia_missile",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "egypt_gambia_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_missile"
+ },
+ {
+  "id": "egypt_gambia_submarine",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "egypt_gambia_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_submarine"
+ },
+ {
+  "id": "egypt_gambia_carrier",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "egypt_gambia_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_carrier"
+ },
+ {
+  "id": "egypt_gambia_battleship",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "egypt_gambia_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_battleship"
+ },
+ {
+  "id": "egypt_gambia_aa_gun",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "egypt_gambia_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_aa_gun"
+ },
+ {
+  "id": "egypt_gambia_at_gun",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "egypt_gambia_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_at_gun"
+ },
+ {
+  "id": "egypt_gambia_fighter",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "egypt_gambia_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_fighter"
+ },
+ {
+  "id": "egypt_gambia_bomber",
+  "country_id": 29,
+  "country_name": "埃及和冈比亚",
+  "cdir": "egypt_gambia",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "egypt_gambia_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。尼罗河风格部队，黄沙与河谷绿洲，金鹰徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "egypt_gambia_bomber"
+ },
+ {
+  "id": "wuhei_renmin_infantry",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "wuhei_renmin_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_infantry"
+ },
+ {
+  "id": "wuhei_renmin_light_tank",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "wuhei_renmin_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_light_tank"
+ },
+ {
+  "id": "wuhei_renmin_medium_tank",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "wuhei_renmin_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_medium_tank"
+ },
+ {
+  "id": "wuhei_renmin_heavy_tank",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "wuhei_renmin_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_heavy_tank"
+ },
+ {
+  "id": "wuhei_renmin_missile",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "wuhei_renmin_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_missile"
+ },
+ {
+  "id": "wuhei_renmin_submarine",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "wuhei_renmin_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_submarine"
+ },
+ {
+  "id": "wuhei_renmin_carrier",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "wuhei_renmin_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_carrier"
+ },
+ {
+  "id": "wuhei_renmin_battleship",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "wuhei_renmin_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_battleship"
+ },
+ {
+  "id": "wuhei_renmin_aa_gun",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "wuhei_renmin_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_aa_gun"
+ },
+ {
+  "id": "wuhei_renmin_at_gun",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "wuhei_renmin_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_at_gun"
+ },
+ {
+  "id": "wuhei_renmin_fighter",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "wuhei_renmin_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_fighter"
+ },
+ {
+  "id": "wuhei_renmin_bomber",
+  "country_id": 19,
+  "country_name": "无黑人民",
+  "cdir": "wuhei_renmin",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "wuhei_renmin_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。工人共和国风格部队，工装与军装混合，镰锤纹样徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "wuhei_renmin_bomber"
+ },
+ {
+  "id": "beimo_infantry",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "beimo_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_infantry"
+ },
+ {
+  "id": "beimo_light_tank",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "beimo_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_light_tank"
+ },
+ {
+  "id": "beimo_medium_tank",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "beimo_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_medium_tank"
+ },
+ {
+  "id": "beimo_heavy_tank",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "beimo_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_heavy_tank"
+ },
+ {
+  "id": "beimo_missile",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "beimo_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_missile"
+ },
+ {
+  "id": "beimo_submarine",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "beimo_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_submarine"
+ },
+ {
+  "id": "beimo_carrier",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "beimo_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_carrier"
+ },
+ {
+  "id": "beimo_battleship",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "beimo_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_battleship"
+ },
+ {
+  "id": "beimo_aa_gun",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "beimo_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_aa_gun"
+ },
+ {
+  "id": "beimo_at_gun",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "beimo_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_at_gun"
+ },
+ {
+  "id": "beimo_fighter",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "beimo_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_fighter"
+ },
+ {
+  "id": "beimo_bomber",
+  "country_id": 23,
+  "country_name": "北末国",
+  "cdir": "beimo",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "beimo_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。草原荒漠风格部队，戈壁黄沙与风蚀岩石。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "beimo_bomber"
+ },
+ {
+  "id": "nanfei_infantry",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "nanfei_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_infantry"
+ },
+ {
+  "id": "nanfei_light_tank",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "nanfei_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_light_tank"
+ },
+ {
+  "id": "nanfei_medium_tank",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "nanfei_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_medium_tank"
+ },
+ {
+  "id": "nanfei_heavy_tank",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "nanfei_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_heavy_tank"
+ },
+ {
+  "id": "nanfei_missile",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "nanfei_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_missile"
+ },
+ {
+  "id": "nanfei_submarine",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "nanfei_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_submarine"
+ },
+ {
+  "id": "nanfei_carrier",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "nanfei_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_carrier"
+ },
+ {
+  "id": "nanfei_battleship",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "nanfei_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_battleship"
+ },
+ {
+  "id": "nanfei_aa_gun",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "nanfei_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_aa_gun"
+ },
+ {
+  "id": "nanfei_at_gun",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "nanfei_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_at_gun"
+ },
+ {
+  "id": "nanfei_fighter",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "nanfei_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_fighter"
+ },
+ {
+  "id": "nanfei_bomber",
+  "country_id": 31,
+  "country_name": "南非联邦",
+  "cdir": "nanfei",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "nanfei_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。南部非洲风格部队，稀树草原金草色。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "nanfei_bomber"
+ },
+ {
+  "id": "kuangguo_infantry",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "kuangguo_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_infantry"
+ },
+ {
+  "id": "kuangguo_light_tank",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "kuangguo_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_light_tank"
+ },
+ {
+  "id": "kuangguo_medium_tank",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "kuangguo_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_medium_tank"
+ },
+ {
+  "id": "kuangguo_heavy_tank",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "kuangguo_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_heavy_tank"
+ },
+ {
+  "id": "kuangguo_missile",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "kuangguo_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_missile"
+ },
+ {
+  "id": "kuangguo_submarine",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "kuangguo_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_submarine"
+ },
+ {
+  "id": "kuangguo_carrier",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "kuangguo_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_carrier"
+ },
+ {
+  "id": "kuangguo_battleship",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "kuangguo_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_battleship"
+ },
+ {
+  "id": "kuangguo_aa_gun",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "kuangguo_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_aa_gun"
+ },
+ {
+  "id": "kuangguo_at_gun",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "kuangguo_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_at_gun"
+ },
+ {
+  "id": "kuangguo_fighter",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "kuangguo_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_fighter"
+ },
+ {
+  "id": "kuangguo_bomber",
+  "country_id": 25,
+  "country_name": "矿国",
+  "cdir": "kuangguo",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "kuangguo_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。东方中立国风格部队，都市霓虹与钢铁丛林交织。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "kuangguo_bomber"
+ },
+ {
+  "id": "daihelan_infantry",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "daihelan_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_infantry"
+ },
+ {
+  "id": "daihelan_light_tank",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "daihelan_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_light_tank"
+ },
+ {
+  "id": "daihelan_medium_tank",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "daihelan_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_medium_tank"
+ },
+ {
+  "id": "daihelan_heavy_tank",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "daihelan_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_heavy_tank"
+ },
+ {
+  "id": "daihelan_missile",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "daihelan_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_missile"
+ },
+ {
+  "id": "daihelan_submarine",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "daihelan_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_submarine"
+ },
+ {
+  "id": "daihelan_carrier",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "daihelan_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_carrier"
+ },
+ {
+  "id": "daihelan_battleship",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "daihelan_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_battleship"
+ },
+ {
+  "id": "daihelan_aa_gun",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "daihelan_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_aa_gun"
+ },
+ {
+  "id": "daihelan_at_gun",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "daihelan_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_at_gun"
+ },
+ {
+  "id": "daihelan_fighter",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "daihelan_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_fighter"
+ },
+ {
+  "id": "daihelan_bomber",
+  "country_id": 26,
+  "country_name": "戴荷兰国",
+  "cdir": "daihelan",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "daihelan_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。低地国家风格部队，运河圩田背景，橙色狮纹徽记。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "daihelan_bomber"
+ },
+ {
+  "id": "katahena_infantry",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "infantry",
+  "category_cn": "步兵",
+  "prompt": "katahena_infantry KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。三名现代机械化步兵小队在残破街巷中推进，多地形迷彩作战服、模块化头盔与先进步枪，装备磨损、脸上涂着泥污，背景是硝烟废墟。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_infantry"
+ },
+ {
+  "id": "katahena_light_tank",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "light_tank",
+  "category_cn": "轻型坦克",
+  "prompt": "katahena_light_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。一辆轻型空运坦克高速机动中，细炮管、轻量化底盘，扬起烟尘。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_light_tank"
+ },
+ {
+  "id": "katahena_medium_tank",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "medium_tank",
+  "category_cn": "中型坦克",
+  "prompt": "katahena_medium_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。一辆主战坦克三分之侧面特写，复合装甲炮塔与120毫米滑膛炮，涂装斑驳剥落。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_medium_tank"
+ },
+ {
+  "id": "katahena_heavy_tank",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "heavy_tank",
+  "category_cn": "重型坦克",
+  "prompt": "katahena_heavy_tank KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。一辆重型主战坦克正面特写，楔形复合装甲炮塔、大口径滑膛炮，炮管根部有烧焦焦痕与弹痕，履带沾满泥泞。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_heavy_tank"
+ },
+ {
+  "id": "katahena_missile",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "missile",
+  "category_cn": "导弹",
+  "prompt": "katahena_missile KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。机动式弹道导弹发射车，八轴重型越野底盘，竖起的一枚大型固体燃料导弹，金属筒体反光，地面被尾焰灼烧焦黑。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_missile"
+ },
+ {
+  "id": "katahena_submarine",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "submarine",
+  "category_cn": "潜艇",
+  "prompt": "katahena_submarine KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。一艘战略核潜艇破水而出特写，黑色艇体与龟背发射井，海浪拍打艇身，水线锈迹。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_submarine"
+ },
+ {
+  "id": "katahena_carrier",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "carrier",
+  "category_cn": "航空母舰",
+  "prompt": "katahena_carrier KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。核动力航空母舰，飞行甲板与舰岛高耸，甲板上排列着折叠机翼的舰载机，海浪拍打舰艏。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_carrier"
+ },
+ {
+  "id": "katahena_battleship",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "battleship",
+  "category_cn": "战列舰",
+  "prompt": "katahena_battleship KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。一艘导弹战列舰，前主炮与垂直发射系统阵列，舰体劈开海浪，舰桥凌厉。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_battleship"
+ },
+ {
+  "id": "katahena_aa_gun",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "aa_gun",
+  "category_cn": "防空炮",
+  "prompt": "katahena_aa_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。机动近程防空系统，相控阵雷达与垂直发射单元，待发导弹尾翼泛着冷光。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_aa_gun"
+ },
+ {
+  "id": "katahena_at_gun",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "at_gun",
+  "category_cn": "反坦克炮",
+  "prompt": "katahena_at_gun KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。反坦克炮班组阵地，大口径线膛炮指向远方，伪装网与沙袋工事，炮管灼热。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_at_gun"
+ },
+ {
+  "id": "katahena_fighter",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "fighter",
+  "category_cn": "战斗机",
+  "prompt": "katahena_fighter KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。一架隐身战斗机爬升穿云，无尾三角翼布局、锯齿状隐身涂层，机身编号已磨损掉漆。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_fighter"
+ },
+ {
+  "id": "katahena_bomber",
+  "country_id": 27,
+  "country_name": "卡塔赫纳",
+  "cdir": "katahena",
+  "category": "bomber",
+  "category_cn": "轰炸机",
+  "prompt": "katahena_bomber KARDS卡牌美术风格写实军事插画，2039架空现代战争。南美热带风格部队，丛林绿与加勒比海岸。一架飞翼布局战略轰炸机低空掠过，弹舱微开，机翼下有火烧焦痕。低饱和做旧色调，戏剧性侧光，硝烟与火星迸溅，战损烧焦痕迹与剥落涂装，身经百战老兵气质，写实油画质感，居中构图，竖幅肖像，无文字，无边框，无水印，超清细节",
+  "raw_name": "katahena_bomber"
+ }
+]

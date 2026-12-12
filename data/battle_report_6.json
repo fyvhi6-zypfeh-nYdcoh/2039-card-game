@@ -1,0 +1,170 @@
+[
+ {
+  "main": "baqian",
+  "foe": "moguo",
+  "winner": 1,
+  "turns": 26,
+  "elapsed_s": 0.01,
+  "my_hp": -2,
+  "foe_hp": 8,
+  "my_discard": 18,
+  "foe_discard": 12,
+  "timeout": false,
+  "log_tail": [
+   {
+    "turn": 26,
+    "text": "玩家1 「无黑·B-A03」攻击敌方总部"
+   },
+   {
+    "turn": 26,
+    "text": "造成 3 点伤害（总部剩余 0）"
+   },
+   {
+    "turn": 26,
+    "text": "★ 玩家0 总部被摧毁，玩家1 获胜！"
+   }
+  ],
+  "deck_name": "钢铁闪击",
+  "style": "低费闪击 / 坦克空袭"
+ },
+ {
+  "main": "wuhei",
+  "foe": "najia",
+  "winner": 0,
+  "turns": 19,
+  "elapsed_s": 0.0,
+  "my_hp": 8,
+  "foe_hp": -5,
+  "my_discard": 12,
+  "foe_discard": 8,
+  "timeout": false,
+  "log_tail": [
+   {
+    "turn": 19,
+    "text": "★ 玩家1 总部被摧毁，玩家0 获胜！"
+   },
+   {
+    "turn": 19,
+    "text": "玩家0 「无黑·第277战斗机中队」攻击敌方总部"
+   },
+   {
+    "turn": 19,
+    "text": "造成 3 点伤害（总部剩余 0）"
+   }
+  ],
+  "deck_name": "堡垒反击",
+  "style": "守护伏击 / 反制防守"
+ },
+ {
+  "main": "najia",
+  "foe": "wuhei",
+  "winner": 0,
+  "turns": 15,
+  "elapsed_s": 0.0,
+  "my_hp": 8,
+  "foe_hp": 0,
+  "my_discard": 6,
+  "foe_discard": 5,
+  "timeout": false,
+  "log_tail": [
+   {
+    "turn": 16,
+    "text": "玩家1 卡组已空，总部受到 4 点疲劳伤害（疲劳伤害无视总部保护）"
+   },
+   {
+    "turn": 16,
+    "text": "  玩家1 指挥点 11/11"
+   },
+   {
+    "turn": 16,
+    "text": "★ 玩家1 总部被摧毁，玩家0 获胜！"
+   }
+  ],
+  "deck_name": "空中优势",
+  "style": "战斗机群 / 制空压制"
+ },
+ {
+  "main": "dalei",
+  "foe": "yixiwei",
+  "winner": 0,
+  "turns": 19,
+  "elapsed_s": 0.0,
+  "my_hp": 16,
+  "foe_hp": -1,
+  "my_discard": 3,
+  "foe_discard": 6,
+  "timeout": false,
+  "log_tail": [
+   {
+    "turn": 19,
+    "text": "玩家0 「末国·第256鱼雷轰炸机队」攻击敌方总部"
+   },
+   {
+    "turn": 19,
+    "text": "造成 4 点伤害（总部剩余 0）"
+   },
+   {
+    "turn": 19,
+    "text": "★ 玩家1 总部被摧毁，玩家0 获胜！"
+   }
+  ],
+  "deck_name": "潮涌快攻",
+  "style": "低费铺场 / 山地推进"
+ },
+ {
+  "main": "yixiwei",
+  "foe": "dalei",
+  "winner": 0,
+  "turns": 15,
+  "elapsed_s": 0.0,
+  "my_hp": 20,
+  "foe_hp": -5,
+  "my_discard": 5,
+  "foe_discard": 3,
+  "timeout": false,
+  "log_tail": [
+   {
+    "turn": 15,
+    "text": "★ 玩家1 总部被摧毁，玩家0 获胜！"
+   },
+   {
+    "turn": 15,
+    "text": "玩家0 「伊希维亚·烈焰夜间轰炸机大队」攻击敌方总部"
+   },
+   {
+    "turn": 15,
+    "text": "造成 3 点伤害（总部剩余 0）"
+   }
+  ],
+  "deck_name": "铁壁反制",
+  "style": "反制控制 / 闪击抢线"
+ },
+ {
+  "main": "moguo",
+  "foe": "baqian",
+  "winner": 0,
+  "turns": 19,
+  "elapsed_s": 0.0,
+  "my_hp": 13,
+  "foe_hp": -4,
+  "my_discard": 9,
+  "foe_discard": 6,
+  "timeout": false,
+  "log_tail": [
+   {
+    "turn": 19,
+    "text": "★ 玩家1 总部被摧毁，玩家0 获胜！"
+   },
+   {
+    "turn": 19,
+    "text": "玩家0 「末国·第322火箭炮旅」攻击敌方总部"
+   },
+   {
+    "turn": 19,
+    "text": "造成 3 点伤害（总部剩余 0）"
+   }
+  ],
+  "deck_name": "亡计海军",
+  "style": "伏击烟幕 / 亡计交换"
+ }
+]
