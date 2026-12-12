@@ -7,7 +7,7 @@ const path = require('path');
 
 const PORT = 9333;
 const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
-const PAGE = 'http://127.0.0.1:8099/index_static.html';
+const PAGE = process.env.PAGE_URL || 'http://127.0.0.1:8099/index_static.html';
 const OUT = process.argv[2] || 'static_verify.png';
 const PROFILE = path.join(os.tmpdir(), 'edge_static_' + Date.now());
 

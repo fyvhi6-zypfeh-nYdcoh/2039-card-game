@@ -31,7 +31,7 @@ game/core/tests/  核心测试（25 个文件）
 
 Python 引擎通过 Pyodide 跑在浏览器里，卡池与存档都在本地，不需要启动服务端。
 
-- **在线**：访问 GitHub Pages 站点即可（仓库已配置 Pages）。
+- **在线**：https://fyvhi6-zypfeh-nydcoh.github.io/2039-card-game/ （GitHub Pages，零后台）
 - **本地**：用任意静态服务器打开 `v2_web/index_static.html`，例如
   ```bash
   cd v2_web && py -3.12 -m http.server 8099
