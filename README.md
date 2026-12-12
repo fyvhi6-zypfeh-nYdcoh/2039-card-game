@@ -27,6 +27,25 @@ game/core/tests/  核心测试（25 个文件）
 
 ## 运行
 
+### 方式一：静态版（无需后台进程）
+
+Python 引擎通过 Pyodide 跑在浏览器里，卡池与存档都在本地，不需要启动服务端。
+
+- **在线**：访问 GitHub Pages 站点即可（仓库已配置 Pages）。
+- **本地**：用任意静态服务器打开 `v2_web/index_static.html`，例如
+  ```bash
+  cd v2_web && py -3.12 -m http.server 8099
+  # 浏览器打开 http://127.0.0.1:8099/index_static.html
+  ```
+  注意：`file://` 直接双击不可用——浏览器禁止本地页面 fetch WebAssembly 运行时。
+- 静态资源改动后重新打包引擎：
+  ```bash
+  py -3.12 scripts/build_static.py     # 生成 v2_web/engine_bundle.js
+  ```
+- 存档保存在浏览器 `localStorage`（键名 `2039_state`），清缓存即重置。
+
+### 方式二：Flask 服务端（可多账号）
+
 ```bash
 py -3.12 v2_server.py
 # 浏览器打开 http://127.0.0.1:5210

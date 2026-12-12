@@ -4,7 +4,18 @@
    ========================================================================== */
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => Array.from(document.querySelectorAll(s));
-const api = async (u, opt) => (await fetch(u, opt)).json();
+const api = async (u, opt) => {
+  // 静态模式：请求直接交给浏览器内的 Python 引擎
+  if (window.pyApi) {
+    const method = (opt && opt.method) || 'GET';
+    let body = null;
+    if (opt && opt.body) {
+      try { body = JSON.parse(opt.body); } catch (e) { body = null; }
+    }
+    return window.pyApi(method, u, body);
+  }
+  return (await fetch(u, opt)).json();
+};
 const post = (u, body) => api(u, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
 
 let BOOT = null, PROFILE = null, MYDECKS = [];
@@ -1315,8 +1326,18 @@ function renderRules() {
 
 /* ========================================================== 启动 */
 async function init() {
+  // 静态模式：等待浏览器内引擎就绪，并直接以本地账号进入
+  if (window.__PY_READY__) {
+    try { await window.__PY_READY__; } catch (e) { /* 失败时退回普通模式 */ }
+  }
   // 先登录 / 注册，通过后才加载
   const me = await api('/api/auth/me');
+  if (window.__STATIC_MODE__ && me && me.ok && me.user) {
+    SESSION_USER = me.user;
+    go('loading');
+    await bootAfterAuth();
+    return;
+  }
   const hint = $('#authHint');
   if (me.accounts && me.accounts.length) {
     hint.innerHTML = '已有账号：' + me.accounts.map(a => `<b>${esc(a)}</b>`).join('、')
