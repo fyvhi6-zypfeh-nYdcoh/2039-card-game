@@ -36,3 +36,17 @@ Thumbs.db
 # ---- 日志与临时截图 ----
 *.log
 v2_web/*.png
+
+# ---- WorkBuddy 内部身份 / 记忆 / 工具状态（不进公开仓库） ----
+.consolidate-state.json
+.qclaw-version
+.openclaw/
+skills/
+AGENTS.md
+DREAMS.md
+HEARTBEAT.md
+IDENTITY.md
+SOUL.md
+TOOLS.md
+USER.md
+MEMORY.md
